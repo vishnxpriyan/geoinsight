@@ -1,0 +1,1 @@
+# GeoInsight AI Schemas Package

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none">
+  <defs>
+    <linearGradient id="pinGrad" x1="8" y1="4" x2="40" y2="44" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#38BDF8" />
+      <stop offset="1" stop-color="#1D4ED8" />
+    </linearGradient>
+    <linearGradient id="nodeGrad" x1="16" y1="12" x2="32" y2="28" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#06B6D4" />
+      <stop offset="1" stop-color="#3B82F6" />
+    </linearGradient>
+  </defs>
+  <!-- Base Grid Lines -->
+  <path d="M6 36L42 36M6 42L42 42M12 30L12 44M24 30L24 44M36 30L36 44" stroke="#1E293B" stroke-width="1.5" stroke-linecap="round" />
+  
+  <!-- Outer Pin -->
+  <path d="M24 4C14.0589 4 6 12.0589 6 22C6 33.5 24 44 24 44C24 44 42 33.5 42 22C42 12.0589 33.9411 4 24 4Z" fill="url(#pinGrad)" fill-opacity="0.15" stroke="url(#pinGrad)" stroke-width="2.5" stroke-linejoin="round" />
+  
+  <!-- Network & AI Core -->
+  <circle cx="24" cy="20" r="7" fill="url(#nodeGrad)" stroke="#60A5FA" stroke-width="1.5" />
+  
+  <!-- Constellation Nodes -->
+  <circle cx="16" cy="14" r="2" fill="#38BDF8" />
+  <circle cx="32" cy="14" r="2" fill="#38BDF8" />
+  <circle cx="24" cy="29" r="2.5" fill="#60A5FA" />
+  
+  <!-- Connections -->
+  <path d="M16 14L24 20M32 14L24 20M24 20L24 29" stroke="#93C5FD" stroke-width="1.5" stroke-linecap="round" />
+</svg>
